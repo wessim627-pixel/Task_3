@@ -1,0 +1,10 @@
+div {
+    margin: 20px 15px;
+
+    border: 2px dashed #66b3ff;
+    border-radius: 3px;
+
+    background-color: antiquewhite;
+
+    text-align: center;
+}
